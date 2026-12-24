@@ -203,10 +203,10 @@
 .book-prose li + li { margin-top: 0.35em; }
 .book-prose li::marker { color: var(--muted-foreground); }
 .book-prose blockquote {
-  border-left: 2px solid var(--border);
+  border-left: 2px solid var(--accent);
   padding-left: 1.1em;
-  font-style: italic;
-  color: var(--muted-foreground);
+  font-style: normal;
+  color: var(--foreground);
 }
 .book-prose hr {
   border: 0;
